@@ -1,6 +1,6 @@
 // src/data/http.client.js
 
-const API = "https://api.themoviedb.org/3";
+const API = "https://api.themoviedb.org/";
 
 export function get(path) {
   return fetch(API + path, {
